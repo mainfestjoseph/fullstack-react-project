@@ -1,0 +1,8 @@
+/* Global styles */
+html, body, #root {
+  height: 100%;
+}
+body {
+  background-color: rgb(0, 174, 255) !important;
+  color: #111;
+}
